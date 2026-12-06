@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T02:24:22.113Z",
-  "latest_stable": "7.3.7",
+  "fetchedAt": "2026-12-06T12:07:39.197Z",
+  "latest_stable": "7.3.8",
   "kernels": [
     {
       "version": "7.4-rc5",
@@ -10,38 +10,38 @@
       "iseol": false
     },
     {
-      "version": "7.3.7",
+      "version": "7.3.8",
       "moniker": "stable",
-      "released": "2026-11-30",
-      "daysAgo": 6,
+      "released": "2026-12-06",
+      "daysAgo": 0,
       "iseol": false
     },
     {
-      "version": "6.18.66",
+      "version": "6.18.67",
       "moniker": "longterm",
-      "released": "2026-11-30",
-      "daysAgo": 6,
+      "released": "2026-12-06",
+      "daysAgo": 0,
       "iseol": false
     },
     {
-      "version": "6.12.120",
+      "version": "6.12.121",
       "moniker": "longterm",
-      "released": "2026-11-30",
-      "daysAgo": 6,
+      "released": "2026-12-06",
+      "daysAgo": 0,
       "iseol": false
     },
     {
-      "version": "6.6.163",
+      "version": "6.6.164",
       "moniker": "longterm",
-      "released": "2026-11-23",
-      "daysAgo": 13,
+      "released": "2026-12-06",
+      "daysAgo": 0,
       "iseol": false
     },
     {
-      "version": "6.1.193",
+      "version": "6.1.194",
       "moniker": "longterm",
-      "released": "2026-11-23",
-      "daysAgo": 13,
+      "released": "2026-12-06",
+      "daysAgo": 0,
       "iseol": false
     },
     {

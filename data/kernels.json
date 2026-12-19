@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T06:25:02.401Z",
+  "fetchedAt": "2026-12-19T13:20:43.236Z",
   "latest_stable": "7.3.9",
   "kernels": [
     {
@@ -17,31 +17,31 @@
       "iseol": false
     },
     {
-      "version": "6.18.68",
+      "version": "6.18.69",
       "moniker": "longterm",
-      "released": "2026-12-14",
-      "daysAgo": 5,
+      "released": "2026-12-19",
+      "daysAgo": 0,
       "iseol": false
     },
     {
-      "version": "6.12.122",
+      "version": "6.12.123",
       "moniker": "longterm",
-      "released": "2026-12-14",
-      "daysAgo": 5,
+      "released": "2026-12-19",
+      "daysAgo": 0,
       "iseol": false
     },
     {
-      "version": "6.6.165",
+      "version": "6.6.166",
       "moniker": "longterm",
-      "released": "2026-12-14",
-      "daysAgo": 5,
+      "released": "2026-12-19",
+      "daysAgo": 0,
       "iseol": false
     },
     {
-      "version": "6.1.195",
+      "version": "6.1.196",
       "moniker": "longterm",
-      "released": "2026-12-14",
-      "daysAgo": 5,
+      "released": "2026-12-19",
+      "daysAgo": 0,
       "iseol": false
     },
     {

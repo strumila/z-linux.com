@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T13:20:43.236Z",
-  "latest_stable": "7.3.9",
+  "fetchedAt": "2026-12-19T18:31:55.709Z",
+  "latest_stable": "7.3.10",
   "kernels": [
     {
       "version": "7.4-rc7",
@@ -10,10 +10,10 @@
       "iseol": false
     },
     {
-      "version": "7.3.9",
+      "version": "7.3.10",
       "moniker": "stable",
-      "released": "2026-12-14",
-      "daysAgo": 5,
+      "released": "2026-12-19",
+      "daysAgo": 0,
       "iseol": false
     },
     {

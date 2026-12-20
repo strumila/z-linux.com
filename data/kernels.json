@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T13:29:26.507Z",
+  "fetchedAt": "2026-12-20T18:33:14.595Z",
   "latest_stable": "7.3.10",
   "kernels": [
     {
@@ -17,10 +17,10 @@
       "iseol": false
     },
     {
-      "version": "6.18.69",
+      "version": "6.18.70",
       "moniker": "longterm",
-      "released": "2026-12-19",
-      "daysAgo": 1,
+      "released": "2026-12-20",
+      "daysAgo": 0,
       "iseol": false
     },
     {

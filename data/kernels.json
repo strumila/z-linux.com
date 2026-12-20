@@ -1,68 +1,68 @@
 {
-  "fetchedAt": "2026-12-19T22:15:44.659Z",
+  "fetchedAt": "2026-12-20T01:08:40.564Z",
   "latest_stable": "7.3.10",
   "kernels": [
     {
       "version": "7.4-rc7",
       "moniker": "mainline",
       "released": "2026-12-13",
-      "daysAgo": 6,
+      "daysAgo": 7,
       "iseol": false
     },
     {
       "version": "7.3.10",
       "moniker": "stable",
       "released": "2026-12-19",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "iseol": false
     },
     {
       "version": "6.18.69",
       "moniker": "longterm",
       "released": "2026-12-19",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "iseol": false
     },
     {
       "version": "6.12.123",
       "moniker": "longterm",
       "released": "2026-12-19",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "iseol": false
     },
     {
       "version": "6.6.166",
       "moniker": "longterm",
       "released": "2026-12-19",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "iseol": false
     },
     {
       "version": "6.1.196",
       "moniker": "longterm",
       "released": "2026-12-19",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "iseol": false
     },
     {
       "version": "5.15.227",
       "moniker": "longterm",
       "released": "2026-12-01",
-      "daysAgo": 18,
+      "daysAgo": 19,
       "iseol": true
     },
     {
       "version": "5.10.276",
       "moniker": "longterm",
       "released": "2026-12-01",
-      "daysAgo": 18,
+      "daysAgo": 19,
       "iseol": true
     },
     {
       "version": "next-20261218",
       "moniker": "linux-next",
       "released": "2026-12-18",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "iseol": false
     }
   ]

@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-21T02:16:52.011Z",
-  "latest_stable": "7.3.10",
+  "fetchedAt": "2026-12-21T09:13:46.171Z",
+  "latest_stable": "7.4",
   "kernels": [
     {
-      "version": "7.4-rc7",
+      "version": "7.4",
       "moniker": "mainline",
-      "released": "2026-12-13",
-      "daysAgo": 8,
+      "released": "2026-12-20",
+      "daysAgo": 1,
       "iseol": false
     },
     {

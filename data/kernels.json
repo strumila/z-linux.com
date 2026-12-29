@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T13:39:24.999Z",
+  "fetchedAt": "2026-12-29T21:16:59.254Z",
   "latest_stable": "7.4",
   "kernels": [
     {
@@ -59,10 +59,10 @@
       "iseol": true
     },
     {
-      "version": "next-20261221",
+      "version": "next-20261229",
       "moniker": "linux-next",
-      "released": "2026-12-21",
-      "daysAgo": 8,
+      "released": "2026-12-29",
+      "daysAgo": 0,
       "iseol": false
     }
   ]
